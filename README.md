@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A3FF,50:1E1E1E,100:FF8C00&height=210&section=header&text=Mohammed%20Bakr%20Alsubhi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineer%20%7C%20Data%20Analyst&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A3FF,50:1E1E1E,100:FF8C00&height=210&section=header&text=Mohammed%20Alsubhi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineer%20%7C%20Data%20Analyst&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <!-- TYPING HEADER -->
